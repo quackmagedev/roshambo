@@ -1,0 +1,76 @@
+## Planet characteristics
+
+| Planet  | Core qualities                                         |
+| ------- | ------------------------------------------------------ |
+| Sun     | Identity, vitality, authority, purpose, consciousness  |
+| Moon    | Instinct, emotion, imagination, habit, the unconscious |
+| Mars    | Action, courage, conflict, force, will                 |
+| Mercury | Intellect, language, analysis, communication, cunning  |
+| Jupiter | Wisdom, faith, growth, law, meaning                    |
+| Venus   | Love, attraction, beauty, harmony, pleasure            |
+| Saturn  | Time, limitation, discipline, reality, necessity       |
+
+---
+
+## What beats what
+
+| Planet  | Beats                      |
+| ------- | -------------------------- |
+| Sun     | Moon, Mars, Jupiter        |
+| Moon    | Mars, Mercury, Venus       |
+| Mars    | Mercury, Jupiter, Saturn   |
+| Mercury | Jupiter, Venus, Sun        |
+| Jupiter | Venus, Saturn, Moon        |
+| Venus   | Saturn, Sun, Mars          |
+| Saturn  | Sun, Moon, Mercury         |
+
+---
+
+## Reasoning
+
+### Sun
+* Sun > Moon — consciousness gives form to the unconscious; purpose organises instinct; identity endures where emotion shifts.
+* Sun > Mars — authority channels force; sovereign will directs raw action; purpose outlasts courage.
+* Sun > Jupiter — the particular self exceeds abstract wisdom; lived identity outranks doctrine; vitality precedes meaning.
+
+### Moon
+* Moon > Mars — habit outlasts will; the unconscious erodes deliberate force; instinct anticipates action.
+* Moon > Mercury — feeling precedes language; imagination exceeds analysis; deep patterns resist being argued away.
+* Moon > Venus — emotional need runs deeper than attraction; instinct shapes desire before pleasure is recognised.
+
+### Mars
+* Mars > Mercury — force silences argument; action precedes analysis; conflict does not wait for communication.
+* Mars > Jupiter — will breaks doctrine; courage acts where wisdom hesitates; force overwhelms deliberation.
+* Mars > Saturn — will overcomes limitation; force breaks barriers; action defeats waiting.
+
+### Mercury
+* Mercury > Jupiter — cunning outmanoeuvres wisdom; analysis punctures belief; argument finds the gap in law.
+* Mercury > Venus — intellect cools pleasure; language reframes attraction; analysis dispels enchantment.
+* Mercury > Sun — intelligence outwits authority; communication reshapes identity; cunning finds what purpose misses.
+
+### Jupiter
+* Jupiter > Venus — law governs attraction; meaning outweighs pleasure; faith transcends harmony.
+* Jupiter > Saturn — hope transcends limitation; growth defies necessity; meaning outlasts time.
+* Jupiter > Moon — wisdom governs emotion; law shapes habit; meaning tames the unconscious.
+
+### Venus
+* Venus > Saturn — love finds a way through necessity; pleasure defies discipline; beauty transcends limitation.
+* Venus > Sun — love humbles pride; attraction draws the self toward other; harmony softens authority.
+* Venus > Mars — attraction disarms aggression; love transforms will; harmony dissolves conflict.
+
+### Saturn
+* Saturn > Sun — necessity outlasts vitality; time erodes authority; reality humbles every purpose.
+* Saturn > Moon — reality checks feeling; time dissolves imagination; necessity disciplines instinct.
+* Saturn > Mercury — time exposes cleverness; reality outlasts argument; necessity silences language.
+
+---
+
+## Structure
+
+The order Sun → Moon → Mars → Mercury → Jupiter → Venus → Saturn → (Sun) forms
+the underlying chain. Each planet beats the **next one**, the one **two ahead**, and
+the one **four ahead** in this chain.
+
+This is the Paley tournament on 7 vertices — the unique 2-paradoxical tournament
+at this size. **2-paradoxical** means: for any two planets, there is always a third
+that both of them beat. No pairing is without a shared victim.
